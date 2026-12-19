@@ -1,0 +1,140 @@
+# Version history
+
+Newest first. Each version lists what was added, what was wrong, and what was fixed.
+
+Version 3.5.0 is the first public release. Earlier versions had limited use.
+
+## 3.5.0 (19 December 2026)
+
+This version tidies up the Personal Account panel. Buttons that ended up sending you to Discord anyway are gone.
+
+Removed:
+
+- Changing a personal account's status, custom status, and avatar. All three only copied some text or an image, and you had to finish the job in Discord.
+- The **Join voice** button in the Personal Account panel. It brought in the bot rather than your own account, which was confusing.
+- The GitHub and Vercel menus in the Personal Account panel. Automatic posts now go through a bot only.
+- The **Website link** field on Vercel routes.
+
+Changed:
+
+- GitHub and Vercel post titles are plain text and cannot be clicked. Repository and website addresses are no longer sent.
+- The affected parts of the in-app guide and PDF were rewritten, with new pictures.
+
+When updating: GitHub and Vercel routes created in the Personal Account panel are deleted and not moved to a bot. Avatar images the app once prepared are also cleared from the data folder.
+
+## 3.4.1 (19 December 2026)
+
+What was wrong in 3.4.0 and earlier: a GitHub account's repository list also showed repositories of other accounts it collaborates on, so a repository could end up under the wrong account.
+
+- Each account can only choose its own repositories.
+- Changing the account on a route clears the previous account's repository.
+- A repository of another account typed by hand is refused, with a note naming the right account.
+- Old routes under the wrong account move to the owner's account if it is connected.
+
+Limitation: repositories owned by an organisation cannot be used.
+
+## 3.4.0 (19 December 2026)
+
+Added automatic posts from Vercel to Discord: build started, succeeded, failed, or canceled, for production and preview.
+
+- The Vercel token is stored encrypted on the PC, and the app only reads deployment status.
+- Deployments that finish while the app is closed are posted once when it opens again.
+- Sidebar spacing is tighter, because the new menu pushed the bottom out of view in small windows.
+
+## 3.3.0 (18 December 2026)
+
+What was fixed: Account 2's Rich Presence was reported as accepted while the Discord profile stayed the same. The fixes in 3.1.1 and 3.2.1 had not covered every cause.
+
+- Accounts 1, 2, and 3 are paired with Discord Stable, Canary, and PTB. The pairs can be swapped.
+- **RPC** and **Profile** are now separate statuses. The app used to say "active" even when the profile had not changed.
+- Fields that Discord would reject are caught before sending, with the reason.
+- Clicking **Apply** many times no longer loses the last update.
+- **Turn off** responds right away. It could take up to 10 seconds before.
+- The "Since applied" timer no longer jumps back after Discord is reopened.
+
+## 3.2.1 (18 December 2026)
+
+Version 3.2 was developed separately from 3.1.1, so it was missing the Rich Presence fix from 3.1.1. This version combines the two. The GitHub features from 3.2 are unchanged.
+
+## 3.2.0 (18 December 2026)
+
+- Several GitHub accounts can be used at once, and each route picks its own.
+- Push and GitHub Actions posts appear sooner, usually within a minute.
+- A GitHub sign-in from an older version becomes the first account.
+
+What was missed: the Rich Presence fix from 3.1.1 was left out. See 3.2.1.
+
+## 3.1.1 (18 December 2026)
+
+What was fixed: the second personal account's Rich Presence did not change, or showed up on the first account. The app always used the first Discord it found open.
+
+- Each personal account is tied to its own Discord account.
+- "Accepted" only appears after Discord has actually replied.
+
+## 3.1.0 (18 December 2026)
+
+Added:
+
+- GitHub integration: pushes, pull requests, issues, Actions, releases, and other events posted to a Discord channel.
+- Privacy masking for all text that is about to be posted.
+- Admin Control in the Personal Account panel.
+- Help with changing a personal account's avatar and status. This was removed in 3.5.0.
+- The About page.
+
+Fixed:
+
+- Deleting the personal account you had open threw you back to the BOT panel.
+- Cards ran past the right edge in small windows.
+- A message draft from the previous account carried over when switching accounts.
+
+## 3.0.0 (18 December 2026)
+
+The app became DCDECK Control by Celes, with a new icon and look.
+
+Added:
+
+- Indonesian and English, switchable without restarting.
+- Admin Control: kick, ban, time out, and manage channels and roles, based on your server roles.
+- Noise and echo reduction for voice, plus a microphone test.
+- A guide inside the app and as a PDF.
+
+Fixed:
+
+- The first syllable was cut off when you started talking.
+- Sound vanished without a message when a microphone or speaker was unplugged.
+- Voice sounded muffled on some devices.
+- The status got stuck on "Connecting" when the app was busy.
+- The server list came back after a bot was turned off.
+- Clicking outside a popup also pressed the button behind it.
+
+## 2.0.0 (17 December 2026)
+
+A rewrite of the original app, then called Discord Remote Tools. Most of the work went into fixing old mistakes.
+
+Connection:
+
+- Bots went down whenever the connection was interrupted and never came back. The "Reconnecting" label in the original was only for show.
+- Connections that died silently were not noticed.
+- A bot would not start if an intent was off. Now it stays connected and tells you what is missing.
+- Rich Presence stopped after Discord was closed.
+
+Ping and memory:
+
+- Ping could show tens of seconds because of a calculation mistake.
+- Memory use kept rising while the app was hidden in the tray.
+
+Interface:
+
+- Input fields were hard to read in Windows light mode.
+- The member and role list was too narrow and could not be resized.
+- Chat in voice channels could not be opened.
+- Animated avatars did not show.
+
+Security:
+
+- Tokens were stored as plain text. They have been encrypted since this version.
+- Phone control could be opened without a PIN. A PIN has been required since this version.
+
+## Original version (before 17 December 2026)
+
+It started as a project called Discord Studio, with bots, Rich Presence, and phone control in one app. Its version numbers and release dates were not recorded. The problems found in it are listed under 2.0.0.
