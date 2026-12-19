@@ -1,70 +1,131 @@
-<img src="images/icon.png" width="72" alt="Ikon DCDECK Control">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo/dcdeck-dark.gif">
+    <img src="images/logo/dcdeck-light.gif" width="120" height="120" alt="DCDECK Control">
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo/hs-dark.gif">
+    <img src="images/logo/hs-light.gif" width="120" height="120" alt="Logo hs">
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo/orbit-dark.gif">
+    <img src="images/logo/orbit-light.gif" width="120" height="120" alt="Logo orbit">
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo/serenity-dark.gif">
+    <img src="images/logo/serenity-light.gif" width="120" height="120" alt="Logo Serenity">
+  </picture>
+</p>
 
-# DCDECK Control by Celes
+<h1 align="center">DCDECK Control by Celes</h1>
 
-[English](README.en.md)
+<p align="center">
+  Aplikasi Windows untuk mengelola bot Discord<br>
+  dan Rich Presence akun Anda dari satu jendela.
+</p>
 
-Aplikasi Windows untuk mengelola bot Discord dan Rich Presence akun Anda dari satu jendela.
+<p align="center">
+  <a href="../../releases/latest"><b>⬇ Unduh</b></a> &nbsp;✦&nbsp;
+  <a href="docs/Panduan%20DCDECK%20Control.pdf"><b>📖 Panduan</b></a> &nbsp;✦&nbsp;
+  <a href="CHANGELOG.md"><b>🕘 Riwayat versi</b></a> &nbsp;✦&nbsp;
+  <a href="https://discord.gg/nVc4GVJu4m"><b>💬 Discord</b></a> &nbsp;✦&nbsp;
+  <a href="README.en.md"><b>🌐 English</b></a>
+</p>
 
-![Halaman Server & Chat](images/server-id.png)
+<p align="center"><sub>Windows 10 dan 11 (64-bit) · Indonesia dan Inggris</sub></p>
 
-DCDECK dipakai berdampingan dengan Discord, bukan menggantikannya. Anda tetap butuh aplikasi Discord untuk memakai akun pribadi.
+<p align="center"><img src="images/server-id.png" width="860" alt="Halaman Server & Chat"></p>
 
-## Unduh
+<p align="center"><i>DCDECK dipakai berdampingan dengan Discord, bukan menggantikannya.<br>Anda tetap butuh aplikasi Discord untuk memakai akun pribadi.</i></p>
 
-Ambil `.exe` terbaru dari halaman [Releases](../../releases/latest), simpan di folder mana saja, lalu klik dua kali. Tidak ada installer.
+<p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
-Aplikasi berjalan di Windows 10 dan 11 (64-bit). Berkasnya belum ditandatangani secara digital, jadi SmartScreen bisa menampilkan peringatan saat pertama dibuka. Untuk memastikan berkasnya utuh, cocokkan dengan isi `SHA256.txt` di rilis yang sama:
+## ✦ Yang bisa dilakukan
+
+### 🤖 Dengan bot
+
+| Fitur | Kegunaan |
+|---|---|
+| **Chat** | Membaca server, mengobrol, dan membalas DM |
+| **Voice** | Masuk voice channel memakai mikrofon dan speaker PC |
+| **Admin** | Kick, ban, timeout, serta mengatur channel dan role sesuai role Anda di server |
+| **Profil** | Mengganti nama, avatar, dan status bot |
+| **Kabar otomatis** | Memposting kabar dari GitHub dan Vercel ke channel pilihan |
+
+### 👤 Dengan akun pribadi
+
+| Fitur | Kegunaan |
+|---|---|
+| **Rich Presence** | Mengatur aktivitas di profil, sampai tiga akun sekaligus |
+| **Chat server** | Membaca lewat bot Anda, dan mengirim pesan dengan nama serta foto Anda (Discord menandainya APP) |
+
+<p align="center"><img src="images/personal-id.png" width="860" alt="Rich Presence akun pribadi"></p>
+
+> [!NOTE]
+> Avatar, status, dan voice akun pribadi tetap diatur di Discord. Melakukannya dari aplikasi lain butuh token akun, dan Discord melarangnya. DCDECK tidak pernah meminta kata sandi atau token akun pribadi Anda.
+
+<p align="center">⋆ ─────── ✦ ─────── ⋆</p>
+
+## ⬇ Unduh dan pasang
+
+1. Ambil berkas `.exe` terbaru dari halaman [Releases](../../releases/latest).
+2. Simpan di folder mana saja, lalu klik dua kali. Tidak ada installer.
+3. Ikuti [panduan bergambar (PDF)](<docs/Panduan DCDECK Control.pdf>). Isinya juga ada di menu **Panduan** di dalam aplikasi.
+
+Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahnya ada di bab kedua panduan.
+
+<details>
+<summary><b>Muncul peringatan SmartScreen?</b></summary>
+
+<br>
+
+Berkasnya belum ditandatangani secara digital, jadi Windows bisa menampilkan peringatan saat pertama dibuka. Untuk memastikan berkasnya utuh, cocokkan hasil perintah ini dengan isi `SHA256.txt` di rilis yang sama:
 
 ```powershell
 Get-FileHash .\dcdeck-control-3.5.0.exe
 ```
 
-## Yang bisa dilakukan
+</details>
 
-Dengan bot:
+<p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
-- membaca server, mengobrol, dan membalas DM
-- masuk voice channel memakai mikrofon dan speaker PC
-- kick, ban, timeout, serta mengatur channel dan role sesuai role Anda di server
-- mengganti nama, avatar, dan status bot
-- memposting kabar dari GitHub dan Vercel ke channel pilihan
+## 🔒 Data dan keamanan
 
-Dengan akun pribadi:
+| Hal | Penjelasan |
+|---|---|
+| **Penyimpanan** | Pengaturan dan token disimpan di PC Anda. Kami tidak punya server yang menerima data Anda |
+| **Enkripsi** | Token dienkripsi oleh Windows dan hanya bisa dibuka lewat akun Windows yang sama |
+| **Tujuan token** | Token bot hanya dikirim ke Discord, token GitHub ke GitHub, dan token Vercel ke Vercel |
+| **Isi posting** | Hanya judul dan satu baris keterangan. Token, email, dan kata sandi yang terbaca di judul disensor |
 
-- mengatur Rich Presence, sampai tiga akun sekaligus
-- membaca chat server lewat bot Anda, dan mengirim pesan dengan nama serta foto Anda (Discord menandainya APP)
+> [!WARNING]
+> Sensor tidak sempurna, jadi jangan menulis rahasia di judul pull request atau nama branch. Vercel juga belum menyediakan token khusus baca. Batasi token Vercel ke satu proyek dan beri tanggal kedaluwarsa.
 
-![Rich Presence akun pribadi](images/personal-id.png)
+<p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
-Tampilannya tersedia dalam bahasa Indonesia dan Inggris.
+## 💬 Bila ada masalah
 
-## Yang tidak bisa dilakukan
+1. Cek bab terakhir panduan.
+2. Bila belum selesai, buka [Issues](../../issues) atau tanya di [server Discord](https://discord.gg/nVc4GVJu4m).
 
-Avatar, status, dan voice akun pribadi tetap diatur di Discord. Melakukannya dari aplikasi lain butuh token akun, dan Discord melarangnya. DCDECK tidak pernah meminta kata sandi atau token akun pribadi Anda.
+Jangan menyertakan token atau PIN di laporan Anda.
 
-## Mulai memakai
+<p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
-Panduan bergambar ada di [Panduan DCDECK Control (PDF)](<docs/Panduan DCDECK Control.pdf>). Isinya juga bisa dibuka dari menu **Panduan** di dalam aplikasi.
+<p align="center">
+  <sub>
+    © 2026 Celes. Semua hak dilindungi.<br>
+    Repo ini berisi rilis dan panduan; kode sumbernya tidak dibuka.<br>
+    Lisensi pustaka pihak ketiga ada di <a href="THIRD-PARTY-NOTICES.txt">THIRD-PARTY-NOTICES.txt</a>.
+  </sub>
+</p>
 
-Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal dan menyalin tokennya. Langkahnya ada di bab kedua panduan.
-
-## Data dan keamanan
-
-Pengaturan dan token disimpan di PC Anda. Token dienkripsi oleh Windows dan hanya bisa dibuka lewat akun Windows yang sama. Token bot hanya dikirim ke Discord, token GitHub ke GitHub, dan token Vercel ke Vercel. Kami tidak punya server yang menerima data Anda.
-
-Posting GitHub dan Vercel hanya berisi judul dan satu baris keterangan. Token, email, dan kata sandi yang terbaca di judul disensor sebelum dikirim, tetapi sensor tidak sempurna. Jangan menulis rahasia di judul pull request atau nama branch.
-
-Vercel belum menyediakan token khusus baca. Batasi token Vercel ke satu proyek dan beri tanggal kedaluwarsa.
-
-## Bila ada masalah
-
-Cek bab terakhir panduan lebih dulu. Bila belum selesai, buka halaman [Issues](../../issues) atau tanya di [server Discord](https://discord.gg/nVc4GVJu4m). Jangan menyertakan token atau PIN di laporan Anda.
-
-Perubahan di setiap versi ada di [CHANGELOG.md](CHANGELOG.md).
-
-## Hak cipta
-
-© 2026 Celes. Semua hak dilindungi. Repo ini berisi rilis dan panduan; kode sumbernya tidak dibuka. Lisensi pustaka pihak ketiga ada di [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
-
-DCDECK Control bukan produk resmi dan tidak berafiliasi dengan Discord Inc., GitHub, Inc., maupun Vercel Inc. Nama dan merek dagangnya milik pemilik masing-masing.
+<p align="center">
+  <sub>
+    DCDECK Control bukan produk resmi dan tidak berafiliasi dengan Discord Inc., GitHub, Inc., maupun Vercel Inc.<br>
+    Nama dan merek dagangnya milik pemilik masing-masing.
+  </sub>
+</p>

@@ -1,70 +1,131 @@
-<img src="images/icon.png" width="72" alt="DCDECK Control icon">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo/dcdeck-dark.gif">
+    <img src="images/logo/dcdeck-light.gif" width="120" height="120" alt="DCDECK Control">
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo/hs-dark.gif">
+    <img src="images/logo/hs-light.gif" width="120" height="120" alt="Logo hs">
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo/orbit-dark.gif">
+    <img src="images/logo/orbit-light.gif" width="120" height="120" alt="Logo orbit">
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo/serenity-dark.gif">
+    <img src="images/logo/serenity-light.gif" width="120" height="120" alt="Logo Serenity">
+  </picture>
+</p>
 
-# DCDECK Control by Celes
+<h1 align="center">DCDECK Control by Celes</h1>
 
-[Bahasa Indonesia](README.md)
+<p align="center">
+  A Windows app for running your Discord bots<br>
+  and your account's Rich Presence from one window.
+</p>
 
-A Windows app for running your Discord bots and your account's Rich Presence from one window.
+<p align="center">
+  <a href="../../releases/latest"><b>⬇ Download</b></a> &nbsp;✦&nbsp;
+  <a href="docs/DCDECK%20Control%20Guide.pdf"><b>📖 Guide</b></a> &nbsp;✦&nbsp;
+  <a href="CHANGELOG.en.md"><b>🕘 Version history</b></a> &nbsp;✦&nbsp;
+  <a href="https://discord.gg/nVc4GVJu4m"><b>💬 Discord</b></a> &nbsp;✦&nbsp;
+  <a href="README.md"><b>🌐 Indonesia</b></a>
+</p>
 
-![The Server & Chat page](images/server-en.png)
+<p align="center"><sub>Windows 10 and 11 (64-bit) · Indonesian and English</sub></p>
 
-DCDECK works alongside Discord and does not replace it. You still need the Discord app for your personal account.
+<p align="center"><img src="images/server-en.png" width="860" alt="The Server & Chat page"></p>
 
-## Download
+<p align="center"><i>DCDECK works alongside Discord and does not replace it.<br>You still need the Discord app for your personal account.</i></p>
 
-Get the latest `.exe` from the [Releases](../../releases/latest) page, save it in any folder, and double-click it. There is no installer.
+<p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
-The app runs on Windows 10 and 11 (64-bit). The file is not digitally signed yet, so SmartScreen may show a warning the first time. To check that your copy is intact, compare it with `SHA256.txt` in the same release:
+## ✦ What it does
+
+### 🤖 With a bot
+
+| Feature | What it does |
+|---|---|
+| **Chat** | Read servers, chat, and answer DMs |
+| **Voice** | Join voice channels with your PC's microphone and speakers |
+| **Admin** | Kick, ban, time out members, and manage channels and roles, within your own server roles |
+| **Profile** | Change the bot's name, avatar, and status |
+| **Automatic news** | Post GitHub and Vercel news to a channel you choose |
+
+### 👤 With a personal account
+
+| Feature | What it does |
+|---|---|
+| **Rich Presence** | Set the activity on your profile, for up to three accounts at once |
+| **Server chat** | Read through your bot, and send messages with your name and picture (Discord marks them APP) |
+
+<p align="center"><img src="images/personal-en.png" width="860" alt="Rich Presence for a personal account"></p>
+
+> [!NOTE]
+> A personal account's avatar, status, and voice stay in Discord. Doing that from another app needs the account token, which Discord forbids. DCDECK never asks for your password or personal account token.
+
+<p align="center">⋆ ─────── ✦ ─────── ⋆</p>
+
+## ⬇ Download and run
+
+1. Get the latest `.exe` from the [Releases](../../releases/latest) page.
+2. Save it in any folder and double-click it. There is no installer.
+3. Follow the [illustrated guide (PDF)](<docs/DCDECK Control Guide.pdf>). It is also in the **Guide** menu inside the app.
+
+For a bot, you need to create your own in the Discord Developer Portal. The second chapter of the guide walks through it.
+
+<details>
+<summary><b>Seeing a SmartScreen warning?</b></summary>
+
+<br>
+
+The file is not digitally signed yet, so Windows may show a warning the first time. To check that your copy is intact, compare the result of this command with `SHA256.txt` in the same release:
 
 ```powershell
 Get-FileHash .\dcdeck-control-3.5.0.exe
 ```
 
-## What it does
+</details>
 
-With a bot you can:
+<p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
-- read servers, chat, and answer DMs
-- join voice channels with your PC's microphone and speakers
-- kick, ban, time out members, and manage channels and roles, within your own server roles
-- change the bot's name, avatar, and status
-- post GitHub and Vercel news to a channel you choose
+## 🔒 Data and security
 
-With a personal account you can:
+| Topic | Details |
+|---|---|
+| **Storage** | Settings and tokens are stored on your PC. We run no server that receives your data |
+| **Encryption** | Windows encrypts the tokens, and only the same Windows account can open them |
+| **Where tokens go** | Bot tokens only to Discord, GitHub tokens to GitHub, and Vercel tokens to Vercel |
+| **Post content** | A title and one line of detail. Tokens, emails, and passwords found in a title are masked |
 
-- set Rich Presence, for up to three accounts at once
-- read server chat through your bot, and send messages with your name and picture (Discord marks them APP)
+> [!WARNING]
+> Masking is not perfect, so do not put secrets in pull request titles or branch names. Vercel also has no read-only tokens yet. Limit your Vercel token to one project and give it an expiry date.
 
-![Rich Presence for a personal account](images/personal-en.png)
+<p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
-The interface is available in Indonesian and English.
+## 💬 If something goes wrong
 
-## What it cannot do
+1. Check the last chapter of the guide.
+2. If that does not help, open an [issue](../../issues) or ask in the [Discord server](https://discord.gg/nVc4GVJu4m).
 
-A personal account's avatar, status, and voice stay in Discord. Doing that from another app needs the account token, which Discord forbids. DCDECK never asks for your password or personal account token.
+Leave tokens and PINs out of your report.
 
-## Getting started
+<p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
-The illustrated guide is in [DCDECK Control Guide (PDF)](<docs/DCDECK Control Guide.pdf>). You can also open it from the **Guide** menu inside the app.
+<p align="center">
+  <sub>
+    © 2026 Celes. All rights reserved.<br>
+    This repository holds releases and guides; the source code is not published.<br>
+    Third-party library licenses are in <a href="THIRD-PARTY-NOTICES.txt">THIRD-PARTY-NOTICES.txt</a>.
+  </sub>
+</p>
 
-For a bot, you need to create your own in the Discord Developer Portal and copy its token. The second chapter of the guide walks through it.
-
-## Data and security
-
-Settings and tokens are stored on your PC. Windows encrypts the tokens, and only the same Windows account can open them. Bot tokens are sent only to Discord, GitHub tokens to GitHub, and Vercel tokens to Vercel. We run no server that receives your data.
-
-GitHub and Vercel posts contain a title and one line of detail. Tokens, emails, and passwords found in a title are masked before sending, but masking is not perfect. Do not put secrets in pull request titles or branch names.
-
-Vercel does not offer read-only tokens yet. Limit your Vercel token to one project and give it an expiry date.
-
-## If something goes wrong
-
-Check the last chapter of the guide first. If that does not help, open an [issue](../../issues) or ask in the [Discord server](https://discord.gg/nVc4GVJu4m). Leave tokens and PINs out of your report.
-
-Changes in each version are listed in [CHANGELOG.en.md](CHANGELOG.en.md).
-
-## Copyright
-
-© 2026 Celes. All rights reserved. This repository holds releases and guides; the source code is not published. Third-party library licenses are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
-
-DCDECK Control is not an official product and is not affiliated with Discord Inc., GitHub, Inc., or Vercel Inc. Their names and trademarks belong to their owners.
+<p align="center">
+  <sub>
+    DCDECK Control is not an official product and is not affiliated with Discord Inc., GitHub, Inc., or Vercel Inc.<br>
+    Their names and trademarks belong to their owners.
+  </sub>
+</p>
