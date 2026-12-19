@@ -1,0 +1,24 @@
+name: Rilis baru DCDECK Control
+run-name: DCDECK Control ${{ github.event.release.tag_name || inputs.versi }} sudah rilis
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      versi:
+        description: Versi yang dikabarkan
+        required: true
+        default: v3.5.0
+
+permissions: {}
+
+jobs:
+  kabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Catat versi
+        env:
+          VERSI: ${{ github.event.release.tag_name || inputs.versi }}
+        run: echo "DCDECK Control $VERSI sudah rilis"
