@@ -75,7 +75,7 @@
 2. Simpan di folder mana saja, lalu klik dua kali. Tidak ada installer.
 3. Ikuti [panduan bergambar (PDF)](<docs/Panduan DCDECK Control.pdf>). Isinya juga ada di menu **Panduan** di dalam aplikasi.
 
-Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahnya ada di bab kedua panduan.
+Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahnya ada di bagian **Menyiapkan bot** pada panduan.
 
 <details>
 <summary><b>Muncul peringatan SmartScreen?</b></summary>
@@ -85,7 +85,7 @@ Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahny
 Berkasnya belum ditandatangani secara digital, jadi Windows bisa menampilkan peringatan saat pertama dibuka. Untuk memastikan berkasnya utuh, cocokkan hasil perintah ini dengan isi `SHA256.txt` di rilis yang sama:
 
 ```powershell
-Get-FileHash .\dcdeck-control-3.5.0.exe
+Get-FileHash .\dcdeck-control-3.5.1.exe
 ```
 
 </details>
@@ -97,7 +97,7 @@ Get-FileHash .\dcdeck-control-3.5.0.exe
 | Hal | Penjelasan |
 |---|---|
 | **Penyimpanan** | Pengaturan dan token disimpan di PC Anda. Kami tidak punya server yang menerima data Anda |
-| **Enkripsi** | Token dienkripsi oleh Windows dan hanya bisa dibuka lewat akun Windows yang sama |
+| **Enkripsi** | Token, PIN, dan alamat webhook dienkripsi oleh Windows dan hanya bisa dibuka lewat akun Windows yang sama |
 | **Tujuan token** | Token bot hanya dikirim ke Discord, token GitHub ke GitHub, dan token Vercel ke Vercel |
 | **Isi posting** | Hanya judul dan satu baris keterangan. Token, email, dan kata sandi yang terbaca di judul disensor |
 

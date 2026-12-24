@@ -4,6 +4,36 @@ Catatan ini disusun dari versi terbaru ke yang paling lama. Tiap versi memuat ap
 
 Versi 3.5.0 adalah rilis publik pertama. Versi sebelumnya dipakai secara terbatas.
 
+## 3.5.1 (25 Desember 2026)
+
+Versi ini menjaga pengaturan dan token agar tidak hilang, memperketat Kontrol dari HP, dan menulis ulang seluruh panduan.
+
+Pengaturan dan token:
+
+- Berkas pengaturan dicadangkan setiap aplikasi dibuka. Bila berkas utamanya rusak, cadangannya dipakai dan Anda diberi tahu lewat Notifikasi.
+- Satu isian yang rusak hanya mengembalikan isian itu ke nilai awal, bukan seluruh pengaturan.
+- Token yang gagal dibuka Windows tetap disimpan. Sebelumnya token itu terhapus saat pengaturan disimpan lagi.
+- Alamat webhook sekarang ikut dienkripsi. Alamat lama dienkripsi otomatis saat versi ini pertama dibuka.
+
+Kontrol dari HP:
+
+- Tampilan baru di halaman Pengaturan: alamat dan PIN mudah dibaca, status jelas, dan daftar HP yang terhubung.
+- Tiap HP bisa diputuskan. **Buat PIN baru** mengeluarkan semua HP sekaligus.
+- PIN wajib diisi, minimal 6 karakter. Lima kali salah memblokir perangkat itu selama 10 menit.
+- Situs web yang dibuka di browser ditolak.
+
+Panduan:
+
+- Seluruh isi ditulis ulang dalam bahasa Indonesia dan Inggris, dengan gambar baru. Ada bagian baru: Server & Chat, Kontrol dari HP, serta Data, cadangan, dan keamanan.
+- Halaman Panduan punya kotak pencarian, tautan antarbagian, dan tombol ke bagian sebelum dan sesudahnya.
+
+Lainnya:
+
+- Bila aplikasi tertutup sendiri, sebabnya dicatat di PC ini dan diberitahukan saat dibuka lagi. Catatan itu tidak dikirim ke mana pun.
+- Pustaka Windows hanya dimuat dari folder sistem.
+
+Saat memperbarui: bila PIN lama kurang dari 6 karakter, aplikasi meminta PIN baru sebelum HP bisa tersambung lagi.
+
 ## 3.5.0 (19 Desember 2026)
 
 Versi ini merapikan panel Akun Pribadi. Tombol yang ujungnya tetap menyuruh pindah ke Discord dihapus.

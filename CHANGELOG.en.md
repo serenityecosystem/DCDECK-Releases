@@ -4,6 +4,36 @@ Newest first. Each version lists what was added, what was wrong, and what was fi
 
 Version 3.5.0 is the first public release. Earlier versions had limited use.
 
+## 3.5.1 (25 December 2026)
+
+This version protects settings and tokens from being lost, tightens Phone control, and rewrites the whole guide.
+
+Settings and tokens:
+
+- The settings file is backed up every time the app opens. If the main file is damaged, the backup is used and Notifications tells you.
+- One damaged field only resets that field, not all settings.
+- A token Windows cannot open is kept. Before, it was erased the next time settings were saved.
+- Webhook addresses are now encrypted too. Old addresses are encrypted automatically the first time this version opens.
+
+Phone control:
+
+- A new layout on the Settings page: readable address and PIN, a clear status, and a list of connected phones.
+- Each phone can be disconnected. **New PIN** removes every phone at once.
+- A PIN is required, with at least 6 characters. Five wrong tries block that device for 10 minutes.
+- Websites open in a browser are refused.
+
+Guide:
+
+- All content is rewritten in Indonesian and English, with new images. New sections: Server & Chat, Phone control, and Data, backup, and security.
+- The Guide page has a search box, links between sections, and buttons to the previous and next section.
+
+Other:
+
+- If the app closes by itself, the cause is recorded on this PC and shown the next time it opens. The record is never sent anywhere.
+- Windows libraries are only loaded from the system folder.
+
+When updating: if your old PIN is shorter than 6 characters, the app asks for a new one before a phone can connect again.
+
 ## 3.5.0 (19 December 2026)
 
 This version tidies up the Personal Account panel. Buttons that ended up sending you to Discord anyway are gone.

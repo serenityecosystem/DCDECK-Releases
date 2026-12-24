@@ -75,7 +75,7 @@
 2. Save it in any folder and double-click it. There is no installer.
 3. Follow the [illustrated guide (PDF)](<docs/DCDECK Control Guide.pdf>). It is also in the **Guide** menu inside the app.
 
-For a bot, you need to create your own in the Discord Developer Portal. The second chapter of the guide walks through it.
+For a bot, you need to create your own in the Discord Developer Portal. **Setting up a bot** in the guide walks through it.
 
 <details>
 <summary><b>Seeing a SmartScreen warning?</b></summary>
@@ -85,7 +85,7 @@ For a bot, you need to create your own in the Discord Developer Portal. The seco
 The file is not digitally signed yet, so Windows may show a warning the first time. To check that your copy is intact, compare the result of this command with `SHA256.txt` in the same release:
 
 ```powershell
-Get-FileHash .\dcdeck-control-3.5.0.exe
+Get-FileHash .\dcdeck-control-3.5.1.exe
 ```
 
 </details>
@@ -97,7 +97,7 @@ Get-FileHash .\dcdeck-control-3.5.0.exe
 | Topic | Details |
 |---|---|
 | **Storage** | Settings and tokens are stored on your PC. We run no server that receives your data |
-| **Encryption** | Windows encrypts the tokens, and only the same Windows account can open them |
+| **Encryption** | Windows encrypts tokens, the PIN, and webhook addresses, and only the same Windows account can open them |
 | **Where tokens go** | Bot tokens only to Discord, GitHub tokens to GitHub, and Vercel tokens to Vercel |
 | **Post content** | A title and one line of detail. Tokens, emails, and passwords found in a title are masked |
 
