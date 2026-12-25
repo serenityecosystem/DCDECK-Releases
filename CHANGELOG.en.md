@@ -4,6 +4,24 @@ Newest first. Each version lists what was added, what was wrong, and what was fi
 
 Version 3.5.0 is the first public release. Earlier versions had limited use.
 
+## 4.1.0 (25 December 2026)
+
+This version makes text sharper and the app lighter. Features and page layout are the same as in 4.0.0.
+
+Look:
+
+- Text is drawn sharper, most of all the small text in member lists and descriptions.
+- The edge of a list fades when there is more to scroll, so you can see that it continues.
+
+Performance:
+
+- Busy servers use less CPU.
+
+Behind the scenes:
+
+- The interface library is now the latest version.
+- The core code is split into small parts with more tests, so later fixes are safer.
+
 ## 4.0.0 (25 December 2026)
 
 DCDECK Control is now called **Serenity Ecosystem**, with a new look that is easier on the eyes.

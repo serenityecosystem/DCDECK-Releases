@@ -4,6 +4,24 @@ Catatan ini disusun dari versi terbaru ke yang paling lama. Tiap versi memuat ap
 
 Versi 3.5.0 adalah rilis publik pertama. Versi sebelumnya dipakai secara terbatas.
 
+## 4.1.0 (25 Desember 2026)
+
+Versi ini membuat teks lebih tajam dan aplikasi lebih ringan. Fitur dan susunan halamannya sama dengan 4.0.0.
+
+Tampilan:
+
+- Teks digambar lebih tajam, terutama ukuran kecil di daftar member dan keterangan.
+- Tepi daftar yang masih bisa digulir memudar, jadi terlihat ada isi di bawahnya.
+
+Kinerja:
+
+- Server yang ramai memakai CPU lebih sedikit.
+
+Di balik layar:
+
+- Pustaka tampilan dinaikkan ke versi terbaru.
+- Kode inti dipecah menjadi bagian kecil dan ditambah pengujian, supaya perbaikan berikutnya lebih aman.
+
 ## 4.0.0 (25 Desember 2026)
 
 DCDECK Control sekarang bernama **Serenity Ecosystem**, dengan tampilan baru yang lebih nyaman di mata.
