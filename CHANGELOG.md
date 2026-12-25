@@ -4,6 +4,26 @@ Catatan ini disusun dari versi terbaru ke yang paling lama. Tiap versi memuat ap
 
 Versi 3.5.0 adalah rilis publik pertama. Versi sebelumnya dipakai secara terbatas.
 
+## 3.7.0 (25 Desember 2026)
+
+Versi ini membuat server besar lebih lancar dan ukuran aplikasi lebih kecil.
+
+Kecepatan:
+
+- Server & Chat tidak lagi tersendat di server dengan puluhan ribu member. Pencarian member, Admin Control, dan saran sebutan @ ikut lebih cepat.
+- Pengaturan disimpan di latar belakang, jadi tampilan tidak pernah menunggu disk.
+- Berkas aplikasi lebih kecil dari versi sebelumnya.
+
+Perbaikan:
+
+- Bila pengaturan gagal disimpan, pesannya langsung muncul dan penyimpanan dicoba lagi otomatis.
+- Kata pencarian member tidak lagi terbawa ke tab Role.
+
+Halaman Performa:
+
+- Menampilkan waktu membuka aplikasi.
+- Menampilkan kecepatan Discord Desktop membalas Rich Presence untuk tiap akun.
+
 ## 3.6.0 (25 Desember 2026)
 
 Rich Presence akun pribadi sekarang bisa memakai gambar dari PC Anda.

@@ -85,7 +85,7 @@ Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahny
 Berkasnya belum ditandatangani secara digital, jadi Windows bisa menampilkan peringatan saat pertama dibuka. Untuk memastikan berkasnya utuh, cocokkan hasil perintah ini dengan isi `SHA256.txt` di rilis yang sama:
 
 ```powershell
-Get-FileHash .\dcdeck-control-3.6.0.exe
+Get-FileHash .\dcdeck-control-3.7.0.exe
 ```
 
 </details>

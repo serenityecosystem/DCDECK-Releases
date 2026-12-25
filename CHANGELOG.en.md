@@ -4,6 +4,26 @@ Newest first. Each version lists what was added, what was wrong, and what was fi
 
 Version 3.5.0 is the first public release. Earlier versions had limited use.
 
+## 3.7.0 (25 December 2026)
+
+This version makes large servers smoother and the app smaller.
+
+Speed:
+
+- Server & Chat no longer stutters in servers with tens of thousands of members. Member search, Admin Control, and @ mention suggestions are faster too.
+- Settings are saved in the background, so the window never waits for the disk.
+- The app file is smaller than in the previous version.
+
+Fixes:
+
+- If settings cannot be saved, the message appears right away and saving is retried automatically.
+- Member search text no longer carries over to the Role tab.
+
+Performance page:
+
+- Shows how long the app took to open.
+- Shows how fast Discord Desktop answers Rich Presence for each account.
+
 ## 3.6.0 (25 December 2026)
 
 Personal account Rich Presence can now use images from your PC.
