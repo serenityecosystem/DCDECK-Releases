@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/logo/dcdeck-dark.gif">
-    <img src="images/logo/dcdeck-light.gif" width="120" height="120" alt="DCDECK Control">
+    <img src="images/logo/dcdeck-light.gif" width="120" height="120" alt="Serenity Ecosystem">
   </picture>
   &nbsp;&nbsp;
   <picture>
@@ -20,7 +20,7 @@
   </picture>
 </p>
 
-<h1 align="center">DCDECK Control by Celes</h1>
+<h1 align="center">Serenity Ecosystem</h1>
 
 <p align="center">
   A Windows app for running your Discord bots<br>
@@ -29,7 +29,7 @@
 
 <p align="center">
   <a href="../../releases/latest"><b>⬇ Download</b></a> &nbsp;✦&nbsp;
-  <a href="docs/DCDECK%20Control%20Guide.pdf"><b>📖 Guide</b></a> &nbsp;✦&nbsp;
+  <a href="docs/Serenity%20Ecosystem%20Guide.pdf"><b>📖 Guide</b></a> &nbsp;✦&nbsp;
   <a href="CHANGELOG.en.md"><b>🕘 Version history</b></a> &nbsp;✦&nbsp;
   <a href="https://discord.gg/nVc4GVJu4m"><b>💬 Discord</b></a> &nbsp;✦&nbsp;
   <a href="README.md"><b>🌐 Indonesia</b></a>
@@ -37,13 +37,23 @@
 
 <p align="center"><sub>Windows 10 and 11 (64-bit) · Indonesian and English</sub></p>
 
-<p align="center"><img src="images/server-en.png" width="860" alt="The Server & Chat page"></p>
+<p align="center"><img src="images/home-en.png" width="860" alt="The All accounts page"></p>
 
-<p align="center"><i>DCDECK works alongside Discord and does not replace it.<br>You still need the Discord app for your personal account.</i></p>
+<p align="center"><i>Serenity Ecosystem works alongside Discord and does not replace it.<br>You still need the Discord app for your personal account.</i></p>
+
+> [!NOTE]
+> This app used to be called DCDECK Control. Settings and tokens from older versions are picked up right away.
 
 <p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
 ## ✦ What it does
+
+### 🗂 For all accounts
+
+| Feature | What it does |
+|---|---|
+| **All accounts** | See the status, ping, and notifications of every account and bot, and turn them on or off from one page |
+| **Send as** | Choose the sender right in the chat box: the bot, or a personal account that is online |
 
 ### 🤖 With a bot
 
@@ -55,6 +65,8 @@
 | **Profile** | Change the bot's name, avatar, and status |
 | **Automatic news** | Post GitHub and Vercel news to a channel you choose |
 
+<p align="center"><img src="images/server-en.png" width="860" alt="The Server & Chat page"></p>
+
 ### 👤 With a personal account
 
 | Feature | What it does |
@@ -65,7 +77,7 @@
 <p align="center"><img src="images/personal-en.png" width="860" alt="Rich Presence for a personal account"></p>
 
 > [!NOTE]
-> A personal account's avatar, status, and voice stay in Discord. Doing that from another app needs the account token, which Discord forbids. DCDECK never asks for your password or personal account token.
+> A personal account's avatar, status, and voice stay in Discord. Doing that from another app needs the account token, which Discord forbids. Serenity Ecosystem never asks for your password or personal account token.
 
 <p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
@@ -73,7 +85,7 @@
 
 1. Get the latest `.exe` from the [Releases](../../releases/latest) page.
 2. Save it in any folder and double-click it. There is no installer.
-3. Follow the [illustrated guide (PDF)](<docs/DCDECK Control Guide.pdf>). It is also in the **Guide** menu inside the app.
+3. Follow the [illustrated guide (PDF)](<docs/Serenity Ecosystem Guide.pdf>). It is also in the **Guide** menu inside the app.
 
 For a bot, you need to create your own in the Discord Developer Portal. **Setting up a bot** in the guide walks through it.
 
@@ -85,7 +97,7 @@ For a bot, you need to create your own in the Discord Developer Portal. **Settin
 The file is not digitally signed yet, so Windows may show a warning the first time. To check that your copy is intact, compare the result of this command with `SHA256.txt` in the same release:
 
 ```powershell
-Get-FileHash .\dcdeck-control-3.7.0.exe
+Get-FileHash .\serenity-ecosystem-4.0.0.exe
 ```
 
 </details>
@@ -118,7 +130,7 @@ Leave tokens and PINs out of your report.
 
 <p align="center">
   <sub>
-    © 2026 Celes. All rights reserved.<br>
+    © 2026 Serenity Creative Lab · DCDECK Control by Serenity HUB (Serenity Ecosystem). All rights reserved.<br>
     This repository holds releases and guides; the source code is not published.<br>
     Third-party library licenses are in <a href="THIRD-PARTY-NOTICES.txt">THIRD-PARTY-NOTICES.txt</a>.
   </sub>
@@ -126,7 +138,7 @@ Leave tokens and PINs out of your report.
 
 <p align="center">
   <sub>
-    DCDECK Control is not an official product and is not affiliated with Discord Inc., GitHub, Inc., or Vercel Inc.<br>
+    Serenity Ecosystem is not an official product and is not affiliated with Discord Inc., GitHub, Inc., or Vercel Inc.<br>
     Their names and trademarks belong to their owners.
   </sub>
 </p>

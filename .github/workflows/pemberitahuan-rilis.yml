@@ -1,5 +1,5 @@
-name: Rilis baru DCDECK Control
-run-name: DCDECK Control ${{ github.event.release.tag_name || inputs.versi }} sudah rilis
+name: Rilis baru Serenity Ecosystem
+run-name: Serenity Ecosystem ${{ github.event.release.tag_name || inputs.versi }} sudah rilis
 
 on:
   release:
@@ -21,4 +21,4 @@ jobs:
       - name: Catat versi
         env:
           VERSI: ${{ github.event.release.tag_name || inputs.versi }}
-        run: echo "DCDECK Control $VERSI sudah rilis"
+        run: echo "Serenity Ecosystem $VERSI sudah rilis"

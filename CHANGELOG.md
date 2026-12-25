@@ -4,6 +4,32 @@ Catatan ini disusun dari versi terbaru ke yang paling lama. Tiap versi memuat ap
 
 Versi 3.5.0 adalah rilis publik pertama. Versi sebelumnya dipakai secara terbatas.
 
+## 4.0.0 (25 Desember 2026)
+
+DCDECK Control sekarang bernama **Serenity Ecosystem**, dengan tampilan baru yang lebih nyaman di mata.
+
+Nama:
+
+- Nama aplikasi, jendela, ikon tray, dan berkas unduhan berubah. Pengaturan dan token lama langsung terbaca, jadi tidak ada yang perlu diisi ulang.
+- Teks Rich Presence bawaan yang belum pernah Anda ubah ikut memakai nama baru. Teks buatan Anda tidak disentuh.
+
+Tampilan:
+
+- Warna diganti menjadi abu gelap dengan label krem. Teks lebih besar dan jaraknya lebih lega.
+- Halaman pembuka **Semua akun** menampilkan status, ping, notifikasi, dan sakelar tiap akun dan bot.
+- Akun pribadi dan bot ada di kolom kiri, halamannya di tab atas. Tombol **+** menambah akun atau bot.
+- Kartu akun memakai nama Discord yang sedang aktif begitu akun atau bot itu online.
+- Kolom kiri menciut sendiri di jendela yang sempit.
+
+Chat:
+
+- **Kirim sebagai** di bawah kotak chat memilih pengirimnya: bot, atau akun pribadi yang online.
+
+Kinerja:
+
+- Gerakan mouse yang cepat tidak lagi menggambar ulang jendela lebih sering dari yang diperlukan, supaya CPU tidak terbebani.
+- Bila Windows tidak memberi data GPU, halaman Performa menuliskan alasannya.
+
 ## 3.7.0 (25 Desember 2026)
 
 Versi ini membuat server besar lebih lancar dan ukuran aplikasi lebih kecil.

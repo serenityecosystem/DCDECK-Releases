@@ -4,6 +4,32 @@ Newest first. Each version lists what was added, what was wrong, and what was fi
 
 Version 3.5.0 is the first public release. Earlier versions had limited use.
 
+## 4.0.0 (25 December 2026)
+
+DCDECK Control is now called **Serenity Ecosystem**, with a new look that is easier on the eyes.
+
+Name:
+
+- The app name, window, tray icon, and download file have changed. Your existing settings and tokens are picked up right away, so there is nothing to enter again.
+- Default Rich Presence text you never changed uses the new name too. Text you wrote yourself is left alone.
+
+Look:
+
+- The colours are now dark grey with cream labels. Text is larger and spacing is wider.
+- The **All accounts** opening page shows the status, ping, notifications, and a switch for every account and bot.
+- Personal accounts and bots are in the left column, and their pages are in the tabs on top. The **+** button adds an account or bot.
+- Account cards use the active Discord name once that account or bot is online.
+- The left column collapses by itself in a narrow window.
+
+Chat:
+
+- **Send as** under the chat box chooses the sender: the bot, or a personal account that is online.
+
+Performance:
+
+- Fast mouse movement no longer redraws the window more often than needed, to keep CPU use down.
+- If Windows gives no GPU data, the Performance page says why.
+
 ## 3.7.0 (25 December 2026)
 
 This version makes large servers smoother and the app smaller.

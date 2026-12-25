@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/logo/dcdeck-dark.gif">
-    <img src="images/logo/dcdeck-light.gif" width="120" height="120" alt="DCDECK Control">
+    <img src="images/logo/dcdeck-light.gif" width="120" height="120" alt="Serenity Ecosystem">
   </picture>
   &nbsp;&nbsp;
   <picture>
@@ -20,7 +20,7 @@
   </picture>
 </p>
 
-<h1 align="center">DCDECK Control by Celes</h1>
+<h1 align="center">Serenity Ecosystem</h1>
 
 <p align="center">
   Aplikasi Windows untuk mengelola bot Discord<br>
@@ -29,7 +29,7 @@
 
 <p align="center">
   <a href="../../releases/latest"><b>⬇ Unduh</b></a> &nbsp;✦&nbsp;
-  <a href="docs/Panduan%20DCDECK%20Control.pdf"><b>📖 Panduan</b></a> &nbsp;✦&nbsp;
+  <a href="docs/Panduan%20Serenity%20Ecosystem.pdf"><b>📖 Panduan</b></a> &nbsp;✦&nbsp;
   <a href="CHANGELOG.md"><b>🕘 Riwayat versi</b></a> &nbsp;✦&nbsp;
   <a href="https://discord.gg/nVc4GVJu4m"><b>💬 Discord</b></a> &nbsp;✦&nbsp;
   <a href="README.en.md"><b>🌐 English</b></a>
@@ -37,13 +37,23 @@
 
 <p align="center"><sub>Windows 10 dan 11 (64-bit) · Indonesia dan Inggris</sub></p>
 
-<p align="center"><img src="images/server-id.png" width="860" alt="Halaman Server & Chat"></p>
+<p align="center"><img src="images/home-id.png" width="860" alt="Halaman Semua akun"></p>
 
-<p align="center"><i>DCDECK dipakai berdampingan dengan Discord, bukan menggantikannya.<br>Anda tetap butuh aplikasi Discord untuk memakai akun pribadi.</i></p>
+<p align="center"><i>Serenity Ecosystem dipakai berdampingan dengan Discord, bukan menggantikannya.<br>Anda tetap butuh aplikasi Discord untuk memakai akun pribadi.</i></p>
+
+> [!NOTE]
+> Aplikasi ini sebelumnya bernama DCDECK Control. Pengaturan dan token dari versi lama langsung terbaca.
 
 <p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
 ## ✦ Yang bisa dilakukan
+
+### 🗂 Untuk semua akun
+
+| Fitur | Kegunaan |
+|---|---|
+| **Semua akun** | Melihat status, ping, dan notifikasi tiap akun dan bot, lalu menyalakan atau mematikannya dari satu halaman |
+| **Kirim sebagai** | Memilih nama pengirim langsung di kotak chat: bot, atau akun pribadi yang online |
 
 ### 🤖 Dengan bot
 
@@ -55,6 +65,8 @@
 | **Profil** | Mengganti nama, avatar, dan status bot |
 | **Kabar otomatis** | Memposting kabar dari GitHub dan Vercel ke channel pilihan |
 
+<p align="center"><img src="images/server-id.png" width="860" alt="Halaman Server & Chat"></p>
+
 ### 👤 Dengan akun pribadi
 
 | Fitur | Kegunaan |
@@ -65,7 +77,7 @@
 <p align="center"><img src="images/personal-id.png" width="860" alt="Rich Presence akun pribadi"></p>
 
 > [!NOTE]
-> Avatar, status, dan voice akun pribadi tetap diatur di Discord. Melakukannya dari aplikasi lain butuh token akun, dan Discord melarangnya. DCDECK tidak pernah meminta kata sandi atau token akun pribadi Anda.
+> Avatar, status, dan voice akun pribadi tetap diatur di Discord. Melakukannya dari aplikasi lain butuh token akun, dan Discord melarangnya. Serenity Ecosystem tidak pernah meminta kata sandi atau token akun pribadi Anda.
 
 <p align="center">⋆ ─────── ✦ ─────── ⋆</p>
 
@@ -73,7 +85,7 @@
 
 1. Ambil berkas `.exe` terbaru dari halaman [Releases](../../releases/latest).
 2. Simpan di folder mana saja, lalu klik dua kali. Tidak ada installer.
-3. Ikuti [panduan bergambar (PDF)](<docs/Panduan DCDECK Control.pdf>). Isinya juga ada di menu **Panduan** di dalam aplikasi.
+3. Ikuti [panduan bergambar (PDF)](<docs/Panduan Serenity Ecosystem.pdf>). Isinya juga ada di menu **Panduan** di dalam aplikasi.
 
 Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahnya ada di bagian **Menyiapkan bot** pada panduan.
 
@@ -85,7 +97,7 @@ Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahny
 Berkasnya belum ditandatangani secara digital, jadi Windows bisa menampilkan peringatan saat pertama dibuka. Untuk memastikan berkasnya utuh, cocokkan hasil perintah ini dengan isi `SHA256.txt` di rilis yang sama:
 
 ```powershell
-Get-FileHash .\dcdeck-control-3.7.0.exe
+Get-FileHash .\serenity-ecosystem-4.0.0.exe
 ```
 
 </details>
@@ -118,7 +130,7 @@ Jangan menyertakan token atau PIN di laporan Anda.
 
 <p align="center">
   <sub>
-    © 2026 Celes. Semua hak dilindungi.<br>
+    © 2026 Serenity Creative Lab · DCDECK Control by Serenity HUB (Serenity Ecosystem). Semua hak dilindungi.<br>
     Repo ini berisi rilis dan panduan; kode sumbernya tidak dibuka.<br>
     Lisensi pustaka pihak ketiga ada di <a href="THIRD-PARTY-NOTICES.txt">THIRD-PARTY-NOTICES.txt</a>.
   </sub>
@@ -126,7 +138,7 @@ Jangan menyertakan token atau PIN di laporan Anda.
 
 <p align="center">
   <sub>
-    DCDECK Control bukan produk resmi dan tidak berafiliasi dengan Discord Inc., GitHub, Inc., maupun Vercel Inc.<br>
+    Serenity Ecosystem bukan produk resmi dan tidak berafiliasi dengan Discord Inc., GitHub, Inc., maupun Vercel Inc.<br>
     Nama dan merek dagangnya milik pemilik masing-masing.
   </sub>
 </p>

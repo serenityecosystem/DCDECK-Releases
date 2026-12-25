@@ -1,7 +1,7 @@
-DCDECK Control by Celes
+Serenity Ecosystem
 Third-party notices / Pemberitahuan pihak ketiga
 
-DCDECK Control includes the open source packages listed below. Each one keeps its own
+Serenity Ecosystem includes the open source packages listed below. Each one keeps its own
 license. Packages under MPL-2.0 are used unmodified; their source code is available
 from https://crates.io under the name and version shown, and the license text is at
 https://www.mozilla.org/MPL/2.0/. A license named without its text below is the
