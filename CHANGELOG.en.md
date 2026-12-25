@@ -4,6 +4,24 @@ Newest first. Each version lists what was added, what was wrong, and what was fi
 
 Version 3.5.0 is the first public release. Earlier versions had limited use.
 
+## 4.2.0 (25 December 2026)
+
+New:
+
+- **New version notice.** When there is a new release, a button appears at the bottom left and opens the download page. The app only reads the version number on GitHub, sends no data, and installs nothing by itself. You can turn it off in Settings.
+- **GitHub organization repositories** can be used for auto-posting, as long as your account is a member of the organization. For private ones, the app warns you before names and titles are posted.
+- **The Rich Presence preview now matches Discord.** The card is laid out the way Discord does it, GIFs move, and the timer counts from the same moment. The app tells you when something is not applied yet. Cards in **All accounts** show what Discord is showing now.
+- **A new icon for All accounts.**
+
+Changed:
+
+- The colours are back to dark grey with a blue accent. The layout stays the same.
+
+Fixed:
+
+- Notification numbers are now exactly in the middle of their circle.
+- Pages no longer open at the scroll position of the page before them.
+
 ## 4.1.1 (25 December 2026)
 
 - The **Join Serenity HUB** button is now at the top right of every page, not only on the About page.

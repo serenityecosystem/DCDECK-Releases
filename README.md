@@ -96,7 +96,7 @@ Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahny
 Berkasnya belum ditandatangani secara digital, jadi Windows bisa menampilkan peringatan saat pertama dibuka. Untuk memastikan berkasnya utuh, cocokkan hasil perintah ini dengan isi `SHA256.txt` di rilis yang sama:
 
 ```powershell
-Get-FileHash .\serenity-ecosystem-4.1.1.exe
+Get-FileHash .\serenity-ecosystem-4.2.0.exe
 ```
 
 </details>

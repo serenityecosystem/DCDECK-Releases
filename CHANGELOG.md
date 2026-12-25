@@ -4,6 +4,24 @@ Catatan ini disusun dari versi terbaru ke yang paling lama. Tiap versi memuat ap
 
 Versi 3.5.0 adalah rilis publik pertama. Versi sebelumnya dipakai secara terbatas.
 
+## 4.2.0 (25 Desember 2026)
+
+Yang baru:
+
+- **Pemberitahuan versi baru.** Bila ada rilis baru, tombolnya muncul di kiri bawah dan membuka halaman unduhan. Aplikasi hanya membaca nomor versi di GitHub, tidak mengirim data, dan tidak memasang apa pun sendiri. Bisa dimatikan di Pengaturan.
+- **Repo organisasi GitHub** bisa dipakai untuk auto-posting, selama akun Anda anggota organisasinya. Untuk repo privat organisasi, aplikasi mengingatkan sebelum nama dan judulnya ikut diposting.
+- **Pratinjau Rich Presence disamakan dengan Discord.** Susunan kartunya mengikuti Discord, GIF ikut bergerak, dan hitungan waktunya dimulai dari saat yang sama. Bila ada yang belum diterapkan, aplikasi memberi tahu. Kartu di **Semua akun** menampilkan isi yang sedang tampil di Discord.
+- **Ikon baru untuk Semua akun.**
+
+Yang diubah:
+
+- Warna kembali ke abu gelap dengan aksen biru. Tata letaknya tetap.
+
+Yang diperbaiki:
+
+- Angka notifikasi kini tepat di tengah lingkarannya.
+- Halaman yang dibuka tidak lagi mulai dari posisi gulir halaman sebelumnya.
+
 ## 4.1.1 (25 Desember 2026)
 
 - Tombol **Join Serenity HUB** sekarang ada di kanan atas setiap halaman, bukan hanya di halaman Tentang.
