@@ -4,6 +4,10 @@ Newest first. Each version lists what was added, what was wrong, and what was fi
 
 Version 3.5.0 is the first public release. Earlier versions had limited use.
 
+## 4.1.1 (25 December 2026)
+
+- The **Join Serenity HUB** button is now at the top right of every page, not only on the About page.
+
 ## 4.1.0 (25 December 2026)
 
 This version makes text sharper and the app lighter. Features and page layout are the same as in 4.0.0.

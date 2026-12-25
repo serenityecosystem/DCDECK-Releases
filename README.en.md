@@ -31,7 +31,6 @@
   <a href="../../releases/latest"><b>⬇ Download</b></a> &nbsp;✦&nbsp;
   <a href="docs/Serenity%20Ecosystem%20Guide.pdf"><b>📖 Guide</b></a> &nbsp;✦&nbsp;
   <a href="CHANGELOG.en.md"><b>🕘 Version history</b></a> &nbsp;✦&nbsp;
-  <a href="https://discord.gg/nVc4GVJu4m"><b>💬 Discord</b></a> &nbsp;✦&nbsp;
   <a href="README.md"><b>🌐 Indonesia</b></a>
 </p>
 
@@ -97,7 +96,7 @@ For a bot, you need to create your own in the Discord Developer Portal. **Settin
 The file is not digitally signed yet, so Windows may show a warning the first time. To check that your copy is intact, compare the result of this command with `SHA256.txt` in the same release:
 
 ```powershell
-Get-FileHash .\serenity-ecosystem-4.1.0.exe
+Get-FileHash .\serenity-ecosystem-4.1.1.exe
 ```
 
 </details>
@@ -122,7 +121,7 @@ Get-FileHash .\serenity-ecosystem-4.1.0.exe
 ## 💬 If something goes wrong
 
 1. Check the last chapter of the guide.
-2. If that does not help, open an [issue](../../issues) or ask in the [Discord server](https://discord.gg/nVc4GVJu4m).
+2. If that does not help, open an [issue](../../issues).
 
 Leave tokens and PINs out of your report.
 

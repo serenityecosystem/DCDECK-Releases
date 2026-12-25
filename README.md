@@ -31,7 +31,6 @@
   <a href="../../releases/latest"><b>⬇ Unduh</b></a> &nbsp;✦&nbsp;
   <a href="docs/Panduan%20Serenity%20Ecosystem.pdf"><b>📖 Panduan</b></a> &nbsp;✦&nbsp;
   <a href="CHANGELOG.md"><b>🕘 Riwayat versi</b></a> &nbsp;✦&nbsp;
-  <a href="https://discord.gg/nVc4GVJu4m"><b>💬 Discord</b></a> &nbsp;✦&nbsp;
   <a href="README.en.md"><b>🌐 English</b></a>
 </p>
 
@@ -97,7 +96,7 @@ Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahny
 Berkasnya belum ditandatangani secara digital, jadi Windows bisa menampilkan peringatan saat pertama dibuka. Untuk memastikan berkasnya utuh, cocokkan hasil perintah ini dengan isi `SHA256.txt` di rilis yang sama:
 
 ```powershell
-Get-FileHash .\serenity-ecosystem-4.1.0.exe
+Get-FileHash .\serenity-ecosystem-4.1.1.exe
 ```
 
 </details>
@@ -122,7 +121,7 @@ Get-FileHash .\serenity-ecosystem-4.1.0.exe
 ## 💬 Bila ada masalah
 
 1. Cek bab terakhir panduan.
-2. Bila belum selesai, buka [Issues](../../issues) atau tanya di [server Discord](https://discord.gg/nVc4GVJu4m).
+2. Bila belum selesai, buka [Issues](../../issues).
 
 Jangan menyertakan token atau PIN di laporan Anda.
 

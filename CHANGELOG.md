@@ -4,6 +4,10 @@ Catatan ini disusun dari versi terbaru ke yang paling lama. Tiap versi memuat ap
 
 Versi 3.5.0 adalah rilis publik pertama. Versi sebelumnya dipakai secara terbatas.
 
+## 4.1.1 (25 Desember 2026)
+
+- Tombol **Join Serenity HUB** sekarang ada di kanan atas setiap halaman, bukan hanya di halaman Tentang.
+
 ## 4.1.0 (25 Desember 2026)
 
 Versi ini membuat teks lebih tajam dan aplikasi lebih ringan. Fitur dan susunan halamannya sama dengan 4.0.0.
