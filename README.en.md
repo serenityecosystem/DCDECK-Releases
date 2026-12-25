@@ -59,7 +59,7 @@
 
 | Feature | What it does |
 |---|---|
-| **Rich Presence** | Set the activity on your profile, for up to three accounts at once |
+| **Rich Presence** | Set the activity on your profile with images from your PC, GIFs, or a gallery, for up to three accounts at once |
 | **Server chat** | Read through your bot, and send messages with your name and picture (Discord marks them APP) |
 
 <p align="center"><img src="images/personal-en.png" width="860" alt="Rich Presence for a personal account"></p>
@@ -85,7 +85,7 @@ For a bot, you need to create your own in the Discord Developer Portal. **Settin
 The file is not digitally signed yet, so Windows may show a warning the first time. To check that your copy is intact, compare the result of this command with `SHA256.txt` in the same release:
 
 ```powershell
-Get-FileHash .\dcdeck-control-3.5.1.exe
+Get-FileHash .\dcdeck-control-3.6.0.exe
 ```
 
 </details>
@@ -96,7 +96,8 @@ Get-FileHash .\dcdeck-control-3.5.1.exe
 
 | Topic | Details |
 |---|---|
-| **Storage** | Settings and tokens are stored on your PC. We run no server that receives your data |
+| **Storage** | Settings and tokens are stored on your PC and are not sent to us |
+| **Rich Presence images** | Images you choose from your PC are stored on our image server so Discord can show them, without tokens or account identity. Off until you agree to it, and you can delete them at any time |
 | **Encryption** | Windows encrypts tokens, the PIN, and webhook addresses, and only the same Windows account can open them |
 | **Where tokens go** | Bot tokens only to Discord, GitHub tokens to GitHub, and Vercel tokens to Vercel |
 | **Post content** | A title and one line of detail. Tokens, emails, and passwords found in a title are masked |

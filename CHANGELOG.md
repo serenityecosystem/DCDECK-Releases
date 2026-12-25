@@ -4,6 +4,23 @@ Catatan ini disusun dari versi terbaru ke yang paling lama. Tiap versi memuat ap
 
 Versi 3.5.0 adalah rilis publik pertama. Versi sebelumnya dipakai secara terbatas.
 
+## 3.6.0 (25 Desember 2026)
+
+Rich Presence akun pribadi sekarang bisa memakai gambar dari PC Anda.
+
+Gambar Rich Presence:
+
+- Di **Profil & Presence**, bagian **Gambar**, klik **Pilih dari PC** untuk gambar besar atau kecil. PNG, JPG, WebP, dan GIF bergerak diterima.
+- Gambar dipotong menjadi persegi, dikecilkan, dan ditampilkan pratinjaunya sebelum dipasang. GIF yang terlalu besar dikecilkan atau dikurangi framenya sampai muat 4 MB.
+- **Galeri** berisi 12 gambar siap pakai. Tautan sendiri dan nama aset tetap bisa dipakai.
+- Jatah unggah 5 kali sehari untuk tiap akun, terisi lagi pukul 00.00 WIB. Sisanya tertulis di aplikasi.
+- Gambar bisa dihapus dari server kapan saja, dan terhapus sendiri setelah 30 hari tidak dipakai.
+
+Privasi:
+
+- Discord hanya menampilkan gambar yang punya alamat internet, jadi gambar pilihan Anda disimpan di server gambar DCDECK. Fitur ini mati sampai Anda menyetujuinya.
+- Yang dikirim hanya gambar itu dan satu kunci acak. Token, ID, dan nama akun Discord tidak ikut. Semua data lain tetap di PC Anda.
+
 ## 3.5.1 (25 Desember 2026)
 
 Versi ini menjaga pengaturan dan token agar tidak hilang, memperketat Kontrol dari HP, dan menulis ulang seluruh panduan.

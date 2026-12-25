@@ -4,6 +4,23 @@ Newest first. Each version lists what was added, what was wrong, and what was fi
 
 Version 3.5.0 is the first public release. Earlier versions had limited use.
 
+## 3.6.0 (25 December 2026)
+
+Personal account Rich Presence can now use images from your PC.
+
+Rich Presence images:
+
+- In **Profile & Presence**, under **Images**, click **Choose from PC** for the large or small image. PNG, JPG, WebP, and animated GIF are accepted.
+- The image is cropped to a square, made smaller, and previewed before it is used. GIFs that are too large are made smaller or lose some frames until they fit 4 MB.
+- **Gallery** has 12 ready-made images. Your own links and asset names still work.
+- The upload allowance is 5 times a day for each account, refilled at midnight WIB (UTC+7). The app shows how many are left.
+- Images can be deleted from the server at any time, and are deleted automatically after 30 days without use.
+
+Privacy:
+
+- Discord only shows images that have an internet address, so the images you choose are stored on the DCDECK image server. The feature stays off until you agree to it.
+- Only that image and a random key are sent. No Discord tokens, IDs, or names. All other data stays on your PC.
+
 ## 3.5.1 (25 December 2026)
 
 This version protects settings and tokens from being lost, tightens Phone control, and rewrites the whole guide.

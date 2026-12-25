@@ -59,7 +59,7 @@
 
 | Fitur | Kegunaan |
 |---|---|
-| **Rich Presence** | Mengatur aktivitas di profil, sampai tiga akun sekaligus |
+| **Rich Presence** | Mengatur aktivitas di profil dengan gambar dari PC, GIF, atau galeri, sampai tiga akun sekaligus |
 | **Chat server** | Membaca lewat bot Anda, dan mengirim pesan dengan nama serta foto Anda (Discord menandainya APP) |
 
 <p align="center"><img src="images/personal-id.png" width="860" alt="Rich Presence akun pribadi"></p>
@@ -85,7 +85,7 @@ Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahny
 Berkasnya belum ditandatangani secara digital, jadi Windows bisa menampilkan peringatan saat pertama dibuka. Untuk memastikan berkasnya utuh, cocokkan hasil perintah ini dengan isi `SHA256.txt` di rilis yang sama:
 
 ```powershell
-Get-FileHash .\dcdeck-control-3.5.1.exe
+Get-FileHash .\dcdeck-control-3.6.0.exe
 ```
 
 </details>
@@ -96,7 +96,8 @@ Get-FileHash .\dcdeck-control-3.5.1.exe
 
 | Hal | Penjelasan |
 |---|---|
-| **Penyimpanan** | Pengaturan dan token disimpan di PC Anda. Kami tidak punya server yang menerima data Anda |
+| **Penyimpanan** | Pengaturan dan token disimpan di PC Anda dan tidak dikirim ke kami |
+| **Gambar Rich Presence** | Gambar yang Anda pilih dari PC disimpan di server gambar kami supaya Discord bisa menampilkannya, tanpa token atau identitas akun. Mati sampai Anda menyetujuinya, dan bisa dihapus kapan saja |
 | **Enkripsi** | Token, PIN, dan alamat webhook dienkripsi oleh Windows dan hanya bisa dibuka lewat akun Windows yang sama |
 | **Tujuan token** | Token bot hanya dikirim ke Discord, token GitHub ke GitHub, dan token Vercel ke Vercel |
 | **Isi posting** | Hanya judul dan satu baris keterangan. Token, email, dan kata sandi yang terbaca di judul disensor |
