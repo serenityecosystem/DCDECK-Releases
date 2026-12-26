@@ -24,7 +24,7 @@
 
 <p align="center">
   Aplikasi Windows untuk mengelola bot Discord<br>
-  dan Rich Presence akun Anda dari satu jendela.
+  dan Rich Presence akun Anda dari satu jendela, juga dari HP.
 </p>
 
 <p align="center">
@@ -75,6 +75,17 @@
 
 <p align="center"><img src="images/personal-id.png" width="860" alt="Rich Presence akun pribadi"></p>
 
+### 📱 Dari HP
+
+| Fitur | Kegunaan |
+|---|---|
+| **Aplikasi Android** | Mengendalikan semuanya dari HP di Wi-Fi yang sama: akun, Rich Presence, chat, voice, Admin Control, dan kabar otomatis |
+| **Notifikasi** | Mention dan DM masuk sebagai notifikasi HP |
+
+<p align="center"><img src="images/phone-id.png" width="860" alt="Aplikasi HP"></p>
+
+PC harus menyala dengan aplikasinya terbuka. Bot, akun, dan token tetap di PC.
+
 > [!NOTE]
 > Avatar, status, dan voice akun pribadi tetap diatur di Discord. Melakukannya dari aplikasi lain butuh token akun, dan Discord melarangnya. Serenity Ecosystem tidak pernah meminta kata sandi atau token akun pribadi Anda.
 
@@ -86,6 +97,8 @@
 2. Simpan di folder mana saja, lalu klik dua kali. Tidak ada installer.
 3. Ikuti [panduan bergambar (PDF)](<docs/Panduan Serenity Ecosystem.pdf>). Isinya juga ada di menu **Panduan** di dalam aplikasi.
 
+Untuk HP, ambil berkas `.apk` di halaman yang sama (Android 8.0 atau lebih baru), lalu ikuti bab **Kontrol dari HP** pada panduan.
+
 Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahnya ada di bagian **Menyiapkan bot** pada panduan.
 
 <details>
@@ -96,7 +109,7 @@ Untuk bot, Anda perlu membuat bot sendiri di Discord Developer Portal. Langkahny
 Berkasnya belum ditandatangani secara digital, jadi Windows bisa menampilkan peringatan saat pertama dibuka. Untuk memastikan berkasnya utuh, cocokkan hasil perintah ini dengan isi `SHA256.txt` di rilis yang sama:
 
 ```powershell
-Get-FileHash .\serenity-ecosystem-4.2.1.exe
+Get-FileHash .\serenity-ecosystem-4.3.0.exe
 ```
 
 </details>
@@ -111,6 +124,7 @@ Get-FileHash .\serenity-ecosystem-4.2.1.exe
 | **Gambar Rich Presence** | Gambar yang Anda pilih dari PC disimpan di server gambar kami supaya Discord bisa menampilkannya, tanpa token atau identitas akun. Mati sampai Anda menyetujuinya, dan bisa dihapus kapan saja |
 | **Enkripsi** | Token, PIN, dan alamat webhook dienkripsi oleh Windows dan hanya bisa dibuka lewat akun Windows yang sama |
 | **Tujuan token** | Token bot hanya dikirim ke Discord, token GitHub ke GitHub, dan token Vercel ke Vercel |
+| **Kontrol dari HP** | Terenkripsi dan hanya di jaringan Anda sendiri. Mati sampai Anda menyalakannya |
 | **Isi posting** | Hanya judul dan satu baris keterangan. Token, email, dan kata sandi yang terbaca di judul disensor |
 
 > [!WARNING]

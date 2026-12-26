@@ -24,7 +24,7 @@
 
 <p align="center">
   A Windows app for running your Discord bots<br>
-  and your account's Rich Presence from one window.
+  and your account's Rich Presence from one window, or from your phone.
 </p>
 
 <p align="center">
@@ -75,6 +75,17 @@
 
 <p align="center"><img src="images/personal-en.png" width="860" alt="Rich Presence for a personal account"></p>
 
+### 📱 From your phone
+
+| Feature | What it does |
+|---|---|
+| **Android app** | Control everything from a phone on the same Wi-Fi: accounts, Rich Presence, chat, voice, Admin Control, and automatic news |
+| **Notifications** | Mentions and DMs arrive as phone notifications |
+
+<p align="center"><img src="images/phone-en.png" width="860" alt="The phone app"></p>
+
+The PC has to be on with the app open. Bots, accounts, and tokens stay on the PC.
+
 > [!NOTE]
 > A personal account's avatar, status, and voice stay in Discord. Doing that from another app needs the account token, which Discord forbids. Serenity Ecosystem never asks for your password or personal account token.
 
@@ -86,6 +97,8 @@
 2. Save it in any folder and double-click it. There is no installer.
 3. Follow the [illustrated guide (PDF)](<docs/Serenity Ecosystem Guide.pdf>). It is also in the **Guide** menu inside the app.
 
+For your phone, get the `.apk` from the same page (Android 8.0 or later), then follow the **Phone control** chapter of the guide.
+
 For a bot, you need to create your own in the Discord Developer Portal. **Setting up a bot** in the guide walks through it.
 
 <details>
@@ -96,7 +109,7 @@ For a bot, you need to create your own in the Discord Developer Portal. **Settin
 The file is not digitally signed yet, so Windows may show a warning the first time. To check that your copy is intact, compare the result of this command with `SHA256.txt` in the same release:
 
 ```powershell
-Get-FileHash .\serenity-ecosystem-4.2.1.exe
+Get-FileHash .\serenity-ecosystem-4.3.0.exe
 ```
 
 </details>
@@ -111,6 +124,7 @@ Get-FileHash .\serenity-ecosystem-4.2.1.exe
 | **Rich Presence images** | Images you choose from your PC are stored on our image server so Discord can show them, without tokens or account identity. Off until you agree to it, and you can delete them at any time |
 | **Encryption** | Windows encrypts tokens, the PIN, and webhook addresses, and only the same Windows account can open them |
 | **Where tokens go** | Bot tokens only to Discord, GitHub tokens to GitHub, and Vercel tokens to Vercel |
+| **Phone control** | Encrypted, and only inside your own network. Off until you turn it on |
 | **Post content** | A title and one line of detail. Tokens, emails, and passwords found in a title are masked |
 
 > [!WARNING]

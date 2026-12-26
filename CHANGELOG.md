@@ -4,6 +4,22 @@ Catatan ini disusun dari versi terbaru ke yang paling lama. Tiap versi memuat ap
 
 Versi 3.5.0 adalah rilis publik pertama. Versi sebelumnya dipakai secara terbatas.
 
+## 4.3.0 (26 Desember 2026)
+
+Yang baru:
+
+- **Aplikasi HP (Android).** Seluruh aplikasi bisa dikendalikan dari HP di Wi-Fi yang sama: Semua akun dengan foto profil, Rich Presence beserta gambarnya, chat, voice, Admin Control, GitHub, Vercel, notifikasi, dan Performa. Bot, akun, dan token tetap di PC, jadi PC harus menyala. Cara memasangnya ada di bab **Kontrol dari HP** pada panduan.
+- **Sambungan HP dienkripsi.** Saat pertama kali tersambung, HP menampilkan kode yang dicocokkan dengan **Kode PC** di layar PC. PIN baru dikirim setelah itu.
+- **Sakelar Admin Control dari HP** di Pengaturan, untuk mematikan halaman admin di HP saja.
+
+Yang diubah:
+
+- PC hanya mengirim bagian yang sedang dibuka di HP, dan hanya bila isinya berubah.
+
+Yang diperbaiki:
+
+- Foto profil di voice channel sekarang tampil juga untuk server yang belum dibuka.
+
 ## 4.2.1 (26 Desember 2026)
 
 Yang baru:

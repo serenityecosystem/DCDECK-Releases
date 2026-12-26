@@ -4,6 +4,22 @@ Newest first. Each version lists what was added, what was wrong, and what was fi
 
 Version 3.5.0 is the first public release. Earlier versions had limited use.
 
+## 4.3.0 (26 December 2026)
+
+New:
+
+- **Phone app (Android).** Control the whole app from a phone on the same Wi-Fi: All accounts with profile pictures, Rich Presence and its images, chat, voice, Admin Control, GitHub, Vercel, notifications, and Performance. Bots, accounts, and tokens stay on the PC, so the PC has to be on. The **Phone control** chapter of the guide explains how to install it.
+- **Encrypted phone connection.** The first time it connects, the phone shows a code to compare with the **PC code** on the PC screen. The PIN is only sent after that.
+- **Admin Control from the phone** has its own switch in Settings, to turn off only the phone's admin pages.
+
+Changed:
+
+- The PC only sends the part that is open on the phone, and only when it changes.
+
+Fixed:
+
+- Profile pictures in voice channels now also show for servers you have not opened yet.
+
 ## 4.2.1 (26 December 2026)
 
 New:
