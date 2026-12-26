@@ -4,6 +4,19 @@ Catatan ini disusun dari versi terbaru ke yang paling lama. Tiap versi memuat ap
 
 Versi 3.5.0 adalah rilis publik pertama. Versi sebelumnya dipakai secara terbatas.
 
+## 4.2.1 (26 Desember 2026)
+
+Yang baru:
+
+- **Sakelar Rich Presence.** Rich Presence bisa dimatikan dan dinyalakan kapan saja tanpa memutus akun. Isi terakhirnya tetap tersimpan. Sakelarnya ada di kartu **Semua akun** dan di tab **Profil & Presence**.
+- **Foto profil di kartu akun pribadi.** Kartu di **Semua akun** sekarang menampilkan foto profil Discord, sama seperti kartu bot. Gambar Rich Presence tampil kecil di sudutnya.
+
+Yang diperbaiki:
+
+- Akun pribadi yang dimatikan lalu dinyalakan lagi langsung tersambung. Sebelumnya bisa tertahan di "terbuka tetapi belum menjawab".
+- Bila Discord sedang membatasi sambungan baru, aplikasi menunggu giliran dan menampilkan lamanya.
+- Kartu tidak lagi menampilkan "Competing in" tanpa nama. Bot tanpa aktivitas diberi keterangan.
+
 ## 4.2.0 (25 Desember 2026)
 
 Yang baru:

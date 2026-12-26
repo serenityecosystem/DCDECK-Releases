@@ -96,7 +96,7 @@ For a bot, you need to create your own in the Discord Developer Portal. **Settin
 The file is not digitally signed yet, so Windows may show a warning the first time. To check that your copy is intact, compare the result of this command with `SHA256.txt` in the same release:
 
 ```powershell
-Get-FileHash .\serenity-ecosystem-4.2.0.exe
+Get-FileHash .\serenity-ecosystem-4.2.1.exe
 ```
 
 </details>

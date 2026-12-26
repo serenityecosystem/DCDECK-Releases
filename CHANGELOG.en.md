@@ -4,6 +4,19 @@ Newest first. Each version lists what was added, what was wrong, and what was fi
 
 Version 3.5.0 is the first public release. Earlier versions had limited use.
 
+## 4.2.1 (26 December 2026)
+
+New:
+
+- **Rich Presence switch.** Turn Rich Presence off and on at any time without disconnecting the account. What you last set is kept. The switch is on the **All accounts** card and in the **Profile & Presence** tab.
+- **Profile picture on personal account cards.** Cards in **All accounts** now show the Discord profile picture, just like bot cards. The Rich Presence image appears small in its corner.
+
+Fixed:
+
+- A personal account that is turned off and on again connects right away. Before, it could get stuck at "open but not answering yet".
+- When Discord is limiting new connections, the app waits for its turn and shows how long it has been waiting.
+- Cards no longer show "Competing in" without a name. Bots with no activity now say so.
+
 ## 4.2.0 (25 December 2026)
 
 New:
